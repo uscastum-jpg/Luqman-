@@ -1,0 +1,8 @@
+{
+  "name": "ScrapTrack Pro",
+  "description": "Professional scrap metal business management app with offline SQLite database, invoice tracking, inventory management, and batch processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
